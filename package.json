@@ -1,0 +1,26 @@
+{
+  "name": "odin-linked-list",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/castawaypirate/odin-linked-list#readme",
+  "bugs": {
+    "url": "https://github.com/castawaypirate/odin-linked-list/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/castawaypirate/odin-linked-list.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.5",
+    "babel-jest": "^30.4.1",
+    "jest": "^30.4.2"
+  }
+}
